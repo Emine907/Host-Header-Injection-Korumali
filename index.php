@@ -7,7 +7,7 @@ require_once 'PHPMailer/Exception.php';
 require_once 'PHPMailer/PHPMailer.php';
 require_once 'PHPMailer/SMTP.php';
 
-define('SITE_URL', 'https://host-header-injection.onrender.com');
+define('SITE_URL', 'https://host-header-injection-korumali.onrender.com');
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $email = isset($_POST['email']) ? $_POST['email'] : 'kurban@email.com';
