@@ -12,7 +12,7 @@ define('SITE_URL', 'https://host-header-injection-korumali.onrender.com');
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $email = isset($_POST['email']) ? $_POST['email'] : 'kurban@email.com';
     $mock_token = "xyz123abc456secret";
-    $reset_link = SITE_URL . "/host_header_injection_korumali/reset.php?token=" . $mock_token;
+    $reset_link = SITE_URL . "/reset.php?token=" . $mock_token;
 
     // Nesneyi en yalın haliyle türetiyoruz
     $mail = new \PHPMailer\PHPMailer\PHPMailer(true);
